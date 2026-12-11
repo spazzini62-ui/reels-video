@@ -1,7 +1,10 @@
-import cairocffi as cairo, subprocess, math, sys
+import cairocffi as cairo, subprocess, math, sys, json
+
+# Usage: python3 make_video.py config.json out.mp4 [stills]
+CFG = json.load(open(sys.argv[1]))
 
 W, H, FPS = 1080, 1920, 30
-OUT = sys.argv[1] if len(sys.argv) > 1 else "video.mp4"
+OUT = sys.argv[2]
 FONT = "Anton"
 BODY = "Fira Sans"
 
@@ -82,28 +85,27 @@ def s1(cr, t):
         cr.save(); cr.translate(W / 2, 900); cr.scale(sc, sc)
         cr.arc(0, 0, 230, 0, 2 * math.pi); cr.set_source_rgb(*YELLOW); cr.fill()
         cr.restore()
-        text(cr, "C", W / 2, 900, 300, color=(0.05, 0.2, 0.45), scale=sc, shadow=False)
+        text(cr, CFG["prev_letter"], W / 2, 900, 300, color=(0.05, 0.2, 0.45), scale=sc, shadow=False)
     a = ease((t - 1.6) / 0.5)
-    text(cr, "BALENOTTERA", W / 2, 1290, 130, alpha=a)
-    text(cr, "AZZURRA", W / 2, 1430, 130, alpha=a)
+    for j, ln in enumerate(CFG["prev_answer_lines"]):
+        text(cr, ln, W / 2, 1290 + j * 140, 130, alpha=a)
     text(cr, "Hai indovinato? Dimmelo nei commenti", W / 2, 1640, 46, font=BODY, alpha=ease((t - 2.6) / 0.5), shadow=False)
     handle(cr)
 
 def s2(cr, t):
     bg(cr, t + 5, (0.0, 0.3, 0.55), (0.1, 0.1, 0.35))
-    text(cr, "IL SUO CUORE...", W / 2, 300, 110, color=YELLOW, alpha=ease(t / 0.4))
-    card(cr, 470, 320, ease((t - 0.4) / 0.5), "~180 KG", "quanto un pianoforte", (1, 1, 1))
-    card(cr, 850, 320, ease((t - 1.5) / 0.5), "2 BATTITI", "al minuto in immersione", (1, 1, 1))
-    card(cr, 1230, 320, ease((t - 2.6) / 0.5), "11 KG vs 20 KG", "giraffa  vs  elefante", (1, 1, 1))
+    text(cr, CFG["facts_title"], W / 2, 300, 110, color=YELLOW, alpha=ease(t / 0.4))
+    for j, (lab, body) in enumerate(CFG["facts"][:3]):
+        card(cr, 470 + j * 380, 320, ease((t - 0.4 - j * 1.1) / 0.5), lab, body, (1, 1, 1))
     handle(cr)
 
 def s3(cr, t):
     bg(cr, t + 9, (0.45, 0.05, 0.35), (0.95, 0.35, 0.2))
     text(cr, "NUOVO QUIZ", W / 2, 300, 150, color=YELLOW, scale=pop(t / 0.5))
     a = ease((t - 0.5) / 0.4)
-    text(cr, "Quanti cuori", W / 2, 520, 110, alpha=a)
-    text(cr, "ha un polpo?", W / 2, 650, 110, alpha=a)
-    opts = [("A", "1 cuore"), ("B", "2 cuori"), ("C", "3 cuori")]
+    for j, ln in enumerate(CFG["question_lines"][:2]):
+        text(cr, ln, W / 2, 520 + j * 130, 110, alpha=a)
+    opts = list(zip("ABC", CFG["options"]))
     for i, (l, o) in enumerate(opts):
         aa = ease((t - 1.2 - i * 0.4) / 0.4)
         y = 850 + i * 230
@@ -120,7 +122,7 @@ def s3(cr, t):
 scenes = [(4.5, s1), (4.5, s2), (7.0, s3)]
 
 if __name__ == "__main__":
-    if len(sys.argv) > 2 and sys.argv[2] == "stills":
+    if len(sys.argv) > 3 and sys.argv[3] == "stills":
         for i, (d, f) in enumerate(scenes):
             surf = cairo.ImageSurface(cairo.FORMAT_RGB24, W, H)
             f(cairo.Context(surf), d - 0.5)
