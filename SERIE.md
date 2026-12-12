@@ -30,7 +30,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 - L'utente vuole molto più qualità: niente scritte invadenti, tutto in italiano, più coinvolgente.
 - Ep.1 limiti: stessa voce per Francesco e Lanza, 18 s, poca azione di padel.
 - Dagli episodi successivi: voci diverse per ogni personaggio, storyboard da approvare prima del render,
-  modello veo-3.1 1080p, scene di gioco vere, musica, gancio nel primo secondo, cliffhanger finale.
+  scene di gioco vere, musica, gancio nel primo secondo, cliffhanger finale. (Sostituito: vedi "Stile scelto".)
 
 ## Stile scelto (dall'ep. 2)
 - vidIQ, look "anime" (Clean modern anime) su MiniMax H3, video a più scene. Test: studio_9b04ac2f (piaciuto).
@@ -39,3 +39,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
   lato e la palla atterra nel campo AVVERSARIO (o esce "por tres" oltre il vetro avversario). Specificarlo
   in ogni prompt con avversari visibili. Movimenti credibili, niente fisica impossibile.
 - Alternare scene d'azione senza battute (non vengono tagliate) a scene di dialogo; 30-40 s effettivi.
+
+## Produzione automatica
+- Attività programmata "Episodio Aura Padel Club": a giorni alterni alle 16:35 (Europe/Rome).
+- Tetto: massimo 250 crediti vidIQ per episodio (quota prima di avviare).
