@@ -24,4 +24,10 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 ## Contatore campi
 | Episodio | Campi | Note |
 |---|---|---|
-| 1 | 0/7 (1 distrutto) | Eredità, cancello, obiettivo 7 campi. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro. Teaser rivale |
+| 1 | 0/7 (1 distrutto) | Pubblicato 12/12 (media 18125071996741590, vidIQ studio_84a92580). Francesco eredita, Lanza vuole comprare. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro |
+
+## Note di qualità (feedback utente dopo ep. 1)
+- L'utente vuole molto più qualità: niente scritte invadenti, tutto in italiano, più coinvolgente.
+- Ep.1 limiti: stessa voce per Francesco e Lanza, 18 s, poca azione di padel.
+- Dagli episodi successivi: voci diverse per ogni personaggio, storyboard da approvare prima del render,
+  modello veo-3.1 1080p, scene di gioco vere, musica, gancio nel primo secondo, cliffhanger finale.
