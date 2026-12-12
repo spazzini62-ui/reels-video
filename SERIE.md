@@ -24,4 +24,4 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 ## Contatore campi
 | Episodio | Campi | Note |
 |---|---|---|
-| 1 | 0/7 (1 distrutto) | Eredità, cancello, scelta A/B |
+| 1 | 0/7 (1 distrutto) | Eredità, cancello, obiettivo 7 campi. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro. Teaser rivale |
