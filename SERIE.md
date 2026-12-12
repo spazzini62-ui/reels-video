@@ -31,3 +31,11 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 - Ep.1 limiti: stessa voce per Francesco e Lanza, 18 s, poca azione di padel.
 - Dagli episodi successivi: voci diverse per ogni personaggio, storyboard da approvare prima del render,
   modello veo-3.1 1080p, scene di gioco vere, musica, gancio nel primo secondo, cliffhanger finale.
+
+## Stile scelto (dall'ep. 2)
+- vidIQ, look "anime" (Clean modern anime) su MiniMax H3, video a più scene. Test: studio_9b04ac2f (piaciuto).
+- Il look non accetta immagini di riferimento: descrivere sempre i personaggi con le stesse parole.
+- Azioni di padel REALISTICHE: rete al centro, giocatori nei due lati opposti; lo smash parte dal proprio
+  lato e la palla atterra nel campo AVVERSARIO (o esce "por tres" oltre il vetro avversario). Specificarlo
+  in ogni prompt con avversari visibili. Movimenti credibili, niente fisica impossibile.
+- Alternare scene d'azione senza battute (non vengono tagliate) a scene di dialogo; 30-40 s effettivi.
