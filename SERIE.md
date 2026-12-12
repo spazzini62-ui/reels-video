@@ -12,6 +12,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
   orologio d'oro, sorriso falso. Proprietario del **Lanza Padel Arena**, il club di lusso
   rivale. Continua a offrire soldi per comprare l'Aura Padel Club e prova a fregarlo
   (offerte trappola, soffia i maestri, sabota eventi).
+  Immagine di riferimento: Supermetrics upload_ref upl_UDoNWKSL53AbfBTQvPehmw.
 
 ## Struttura di ogni episodio (Reel 20-30 s)
 1. Gancio nei primi 2 secondi (problema o colpo di scena).
