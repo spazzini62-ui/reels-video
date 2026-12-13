@@ -13,6 +13,13 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
   rivale. Continua a offrire soldi per comprare l'Aura Padel Club e prova a fregarlo
   (offerte trappola, soffia i maestri, sabota eventi).
   Immagine di riferimento: Supermetrics upload_ref upl_UDoNWKSL53AbfBTQvPehmw.
+- **Nino** (dall'ep. 2): il vecchio maestro del circolo, ~65 anni. Descrizione fissa nei prompt:
+  "Nino, an old Italian padel coach around 65 with short white hair, white moustache, wiry build,
+  wearing a vintage red tracksuit".
+- Descrizioni fisse usate nei prompt (ep. 2): Francesco = "a handsome Italian man around 30 with dark
+  wavy hair, short beard, athletic build, wearing a blue polo shirt and white padel shorts"; Lanza =
+  "a wealthy Italian man around 55 with grey hair slicked back, tanned skin, dark tailored suit, gold
+  watch, fake smile".
 
 ## Struttura di ogni episodio (Reel 20-30 s)
 1. Gancio nei primi 2 secondi (problema o colpo di scena).
@@ -25,6 +32,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 | Episodio | Campi | Note |
 |---|---|---|
 | 1 | 0/7 (1 distrutto) | Pubblicato 12/12 (media 18125071996741590, vidIQ studio_84a92580). Francesco eredita, Lanza vuole comprare. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro |
+| 2 | 1/7 | Pubblicato 13/12 (media 18137126533688744, vidIQ studio_5f3fd2a1-3a5e-41a6-ab0f-4f503f0e64fd, 238 crediti con musica). Ep.1: 0 commenti, scelta decisa da me = B (vecchio maestro Nino). Nino e Francesco rifanno il primo campo; Lanza offre a Nino il triplo per passare al Lanza Padel Arena. Scelta: A sfido Lanza a una partita, se vinco Nino resta / B pareggio l'offerta con gli ultimi risparmi |
 
 ## Note di qualità (feedback utente dopo ep. 1)
 - L'utente vuole molto più qualità: niente scritte invadenti, tutto in italiano, più coinvolgente.
@@ -43,3 +51,8 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 ## Produzione automatica
 - Attività programmata "Episodio Aura Padel Club": a giorni alterni alle 16:35 (Europe/Rome).
 - Tetto: massimo 250 crediti vidIQ per episodio (quota prima di avviare).
+- Note tecniche (ep. 2): quoteOnly con `scenes` non restituisce prezzo; la chiamata senza quoteOnly
+  (senza startWhole) non avvia nulla sopra 120 crediti e dà il prezzo + planId. Costi: MiniMax H3 768p
+  ~6 crediti/s, musica 25, montaggio (vidiq_compose) 9 per 34 s. Musica a volume 0.35 sotto i dialoghi.
+- Windsor: i commenti si leggono con i campi media_id + comment_text; se media_comments_count è 0
+  non ci sono righe di commenti.
