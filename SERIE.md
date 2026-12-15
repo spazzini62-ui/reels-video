@@ -33,6 +33,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 |---|---|---|
 | 1 | 0/7 (1 distrutto) | Pubblicato 12/12 (media 18125071996741590, vidIQ studio_84a92580). Francesco eredita, Lanza vuole comprare. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro |
 | 2 | 1/7 | Pubblicato 13/12 (media 18137126533688744, vidIQ studio_5f3fd2a1-3a5e-41a6-ab0f-4f503f0e64fd, 238 crediti con musica). Ep.1: 0 commenti, scelta decisa da me = B (vecchio maestro Nino). Nino e Francesco rifanno il primo campo; Lanza offre a Nino il triplo per passare al Lanza Padel Arena. Scelta: A sfido Lanza a una partita, se vinco Nino resta / B pareggio l'offerta con gli ultimi risparmi |
+| 3 | 2/7 (vetri del 2° campo in frantumi) | Pubblicato 15/12 (media 18292475794292764, vidIQ studio_85a4a81d-8f5a-43a1-a35c-eec52d465edc, 244 crediti con musica e controlli). Ep.2: 0 commenti, scelta decisa da me = A (sfida a Lanza). Lanza manda in campo due professionisti in nero; posta: campo nuovo contro il club. Francesco e Nino vincono con uno smash, Nino resta, Lanza paga il 2° campo; la mattina dopo i vetri sono in frantumi. Scelta: A tendo una trappola a Lanza / B lo affronto davanti a tutti |
 
 ## Note di qualità (feedback utente dopo ep. 1)
 - L'utente vuole molto più qualità: niente scritte invadenti, tutto in italiano, più coinvolgente.
@@ -56,3 +57,8 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
   ~6 crediti/s, musica 25, montaggio (vidiq_compose) 9 per 34 s. Musica a volume 0.35 sotto i dialoghi.
 - Windsor: i commenti si leggono con i campi media_id + comment_text; se media_comments_count è 0
   non ci sono righe di commenti.
+- Battute (ep. 3): massimo ~5,5 s / 12 parole per scena, altrimenti la richiesta viene rifiutata. In scene da 6 s
+  restare sotto le 9-10 parole: nell'ep. 3 la fine di due battute è stata tagliata ("il club è mio", "due campi").
+  Usare scene da 7 s per i dialoghi più lunghi.
+- Controllo prima di pubblicare: trascrizione con vidiq_edit_media transcribe_media (1 credito), meglio sulle
+  singole scene prima del montaggio; i video vidIQ non si scaricano dalla shell.
