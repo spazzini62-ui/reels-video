@@ -16,6 +16,9 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 - **Nino** (dall'ep. 2): il vecchio maestro del circolo, ~65 anni. Descrizione fissa nei prompt:
   "Nino, an old Italian padel coach around 65 with short white hair, white moustache, wiry build,
   wearing a vintage red tracksuit".
+- **Sofia Lanza** (dall'ep. 4): figlia di Vittorio Lanza, ~28 anni, giocatrice forte, si ribella al padre.
+  Descrizione fissa: "Sofia, an athletic Italian woman around 28 with a long black ponytail, green eyes"
+  (tuta nera di notte, completo bianco da padel in campo).
 - Descrizioni fisse usate nei prompt (ep. 2): Francesco = "a handsome Italian man around 30 with dark
   wavy hair, short beard, athletic build, wearing a blue polo shirt and white padel shorts"; Lanza =
   "a wealthy Italian man around 55 with grey hair slicked back, tanned skin, dark tailored suit, gold
@@ -34,6 +37,7 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
 | 1 | 0/7 (1 distrutto) | Pubblicato 12/12 (media 18125071996741590, vidIQ studio_84a92580). Francesco eredita, Lanza vuole comprare. Scelta: A rimetto a nuovo da solo / B chiamo il vecchio maestro |
 | 2 | 1/7 | Pubblicato 13/12 (media 18137126533688744, vidIQ studio_5f3fd2a1-3a5e-41a6-ab0f-4f503f0e64fd, 238 crediti con musica). Ep.1: 0 commenti, scelta decisa da me = B (vecchio maestro Nino). Nino e Francesco rifanno il primo campo; Lanza offre a Nino il triplo per passare al Lanza Padel Arena. Scelta: A sfido Lanza a una partita, se vinco Nino resta / B pareggio l'offerta con gli ultimi risparmi |
 | 3 | 2/7 (vetri del 2° campo in frantumi) | Pubblicato 15/12 (media 18292475794292764, vidIQ studio_85a4a81d-8f5a-43a1-a35c-eec52d465edc, 244 crediti con musica e controlli). Ep.2: 0 commenti, scelta decisa da me = A (sfida a Lanza). Lanza manda in campo due professionisti in nero; posta: campo nuovo contro il club. Francesco e Nino vincono con uno smash, Nino resta, Lanza paga il 2° campo; la mattina dopo i vetri sono in frantumi. Scelta: A tendo una trappola a Lanza / B lo affronto davanti a tutti |
+| 4 | 2/7 (vetri rifatti) | Pubblicato 17/12 (media 18095805002305726, vidIQ studio_69cec16d-1688-4ca7-a99d-8f8d3336c47f + clip parlate singole, montaggio finale studio_7ac48651-59f6-42b5-9189-67d3c5465cb7, 250 crediti con musica e controlli). Ep.3: 0 commenti, scelta decisa da me = A (trappola). Di notte si accendono i fari: in campo c'è Sofia, la figlia di Lanza, mandata dal padre; dice basta e gioca in coppia con Francesco, chiudendo il punto con uno smash. Lanza al cancello: "Sofia, torna a casa". Scelta: A la prendo in squadra / B la mando via |
 
 ## Note di qualità (feedback utente dopo ep. 1)
 - L'utente vuole molto più qualità: niente scritte invadenti, tutto in italiano, più coinvolgente.
@@ -62,3 +66,11 @@ nel miglior club della zona: **7 campi**, soci, torneo, bar, maestro.
   Usare scene da 7 s per i dialoghi più lunghi.
 - Controllo prima di pubblicare: trascrizione con vidiq_edit_media transcribe_media (1 credito), meglio sulle
   singole scene prima del montaggio; i video vidIQ non si scaricano dalla shell.
+- Ep. 4: in uno studio a più scene le scene con spokenLine NON sono partite ("cannot deliver the requested speech");
+  l'alternativa "Creator" costa 8 crediti/s e usa una sola voce per tutti: non usarla. Soluzione: generare nello studio solo
+  le scene d'azione e ogni battuta come clip singola (spokenLine in cima, senza `look`, "Clean modern anime style, crisp
+  line art, cel shading" nel prompt), 6 crediti/s, voci diverse; poi montare con vidiq_compose.
+- Filtro contenuti: martello + figura incappucciata rifiutati (rimborsati). Evitare attrezzi usati come armi.
+- La battuta parte a circa metà clip o fa pause lunghe: in 6 s anche 7 parole sono state tagliate. Usare una sola frase
+  breve, oppure 7-8 s. Correzioni gratuite (tagli): vidiq_video_upload + vidiq_video_timeline (edit, export).
+- Controlli: transcribe 1 credito + vidiq_video_watch 5 crediti; tenere ~40 crediti di margine per rifare una clip.
